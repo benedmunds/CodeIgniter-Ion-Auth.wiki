@@ -11,10 +11,10 @@ class Foxy_Controller extends CI_Controller {
         parent::__construct();        
         if (! $this->ion_auth->logged_in())
         {
-            $logout = $this->ion_auth->logout();
             redirect('login', 'refresh');
         }else{
             if(! $this->ion_auth->in_group('Foxy')){
+                //Someone is playing here - lets logout to be safe
                 $logout = $this->ion_auth->logout();
                 redirect('login', 'refresh');
             }
