@@ -17,6 +17,7 @@ class Foxy_Controller extends CI_Controller {
                 //Someone is playing here - lets logout to be safe
                 $logout = $this->ion_auth->logout();
                 redirect('login', 'refresh');
+                //You can instead show a 404 Error page here. Your call!
             }
         }
     }
