@@ -24,4 +24,4 @@ class Foxy_Controller extends CI_Controller {
 }
 ```
 
-Suggestions are most welcome!
+So now whenever I need a "Foxy" only section - I would just extend the controller by Foxy_Controller. Suggestions are most welcome!
