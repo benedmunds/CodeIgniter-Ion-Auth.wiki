@@ -46,7 +46,7 @@ class Check_session
         {
                 if ( ! property_exists(get_instance(), $property))
                 {
-                        show_error('property: ' . strong($property) . ' not exist.');
+                        show_error('property: <strong>' .$property . '</strong> not exist.');
                 }
                 return get_instance()->$property;
         }
